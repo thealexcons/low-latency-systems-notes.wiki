@@ -1,6 +1,6 @@
 A collection of notes about low latency programming techniques and essential knowledge for technical interviews. They cover a wide range of topics, from C++ essentials to low-level optimisation techniques, all of which may be useful for interviews.
 
-### Specific resources used:
+### Some resources used:
 
 * **Website**: [C++ Patterns](https://cpppatterns.com/)
 * **Book:** _A Tour of C++ (2nd edition)_ by Bjarne Stroustrup
